@@ -49,10 +49,10 @@
   },
   "2026-12-16": {
     "warning_count": 0,
-    "error_count": 3,
+    "error_count": 1,
     "skipped_count": 0,
     "sample_warnings": [],
-    "failure_type": "N3_ACTIVE_BLOCK",
-    "error_summary": "    report = do_update(args, other, juris) "
+    "failure_type": "NONE",
+    "error_summary": ""
   }
 }
